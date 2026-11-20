@@ -19,6 +19,11 @@ import { KeywordAudit30DayBody } from "@/components/blog/posts/apple-search-ads-
 import { RoasByCountryBody } from "@/components/blog/posts/apple-search-ads-roas-by-country";
 import { AppsFlyerAlternativeIndieDevsBody } from "@/components/blog/posts/appsflyer-alternative-indie-devs";
 import { SpendVsOrganicRankBody } from "@/components/blog/posts/does-apple-search-ads-spend-actually-affect-your-organic-app-store-ranking";
+import { AppleSearchAdsCampaignNotSpendingBody } from "@/components/blog/posts/apple-search-ads-campaign-not-spending";
+import { AppleSearchAdsViewThroughInstallsBody } from "@/components/blog/posts/apple-search-ads-view-through-installs";
+import { WeeklyAppleSearchAdsReviewBody } from "@/components/blog/posts/weekly-apple-search-ads-review";
+import { ChangingAppStoreMetadataWhileAppleSearchAdsRunBody } from "@/components/blog/posts/changing-app-store-metadata-while-apple-search-ads-run";
+import { AppleSearchAdsIphoneVsIpadBody } from "@/components/blog/posts/apple-search-ads-iphone-vs-ipad";
 import { AppleSearchAdsCpaCapBody } from "@/components/blog/posts/apple-search-ads-cpa-cap";
 import { AppleSearchAdsTtrVsConversionRateBody } from "@/components/blog/posts/apple-search-ads-ttr-vs-conversion-rate";
 import { AppleSearchAdsAgeAndGenderTargetingBody } from "@/components/blog/posts/apple-search-ads-age-and-gender-targeting";
@@ -63,6 +68,14 @@ import { LongTailKeywordsRankBody } from "@/components/blog/posts/long-tail-keyw
 type Params = { slug: string };
 
 const POST_BODIES: Record<string, ComponentType> = {
+  "apple-search-ads-campaign-not-spending":
+    AppleSearchAdsCampaignNotSpendingBody,
+  "apple-search-ads-view-through-installs":
+    AppleSearchAdsViewThroughInstallsBody,
+  "weekly-apple-search-ads-review": WeeklyAppleSearchAdsReviewBody,
+  "changing-app-store-metadata-while-apple-search-ads-run":
+    ChangingAppStoreMetadataWhileAppleSearchAdsRunBody,
+  "apple-search-ads-iphone-vs-ipad": AppleSearchAdsIphoneVsIpadBody,
   "apple-search-ads-cpa-cap": AppleSearchAdsCpaCapBody,
   "apple-search-ads-ttr-vs-conversion-rate":
     AppleSearchAdsTtrVsConversionRateBody,

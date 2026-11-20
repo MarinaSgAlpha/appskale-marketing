@@ -55,6 +55,298 @@ export type BlogPost = {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "apple-search-ads-campaign-not-spending",
+    title: "Why Your Apple Search Ads Campaign Is Not Spending",
+    description:
+      "A campaign at zero spend has not been tested. Here is the order to check bids, caps, audience, and keywords before you add budget.",
+    author: { name: "Sam H", url: "https://www.linkedin.com/in/mghtut/" },
+    faq: [
+      {
+        question: "Why is my Apple Search Ads campaign not spending?",
+        answer:
+          "Usually the ad is not entering auctions. Check that the campaign is serving, the max CPT can win, a CPA cap is not below the tap price, audience settings are not tiny, and the keywords match real searches.",
+      },
+      {
+        question: "Should I raise my daily budget if spend is zero?",
+        answer:
+          "No. A higher budget does not enter auctions you are losing or excluded from. Fix delivery first. Raise budget only after a keyword you want is spending and hitting the cap.",
+      },
+      {
+        question: "Does zero spend mean the keyword is bad?",
+        answer:
+          "No. Zero spend means the keyword was not tested. Do not pause it for poor ROAS. Fix delivery, get impressions, then judge taps and revenue.",
+      },
+      {
+        question: "Can a CPA cap stop an Apple Search Ads campaign from spending?",
+        answer:
+          "Yes. Apple warns that a CPA cap set too low, or below your max CPT, can cut impressions and installs.",
+      },
+    ],
+    about: [
+      { name: "Apple Search Ads" },
+      { name: "Campaign Delivery" },
+      { name: "Max CPT" },
+      { name: "CPA Cap" },
+    ],
+    mentions: [
+      {
+        type: "SoftwareApplication",
+        name: "AppSkale",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "Web",
+        description:
+          "An Apple Search Ads analytics tool that shows keyword-level spend and RevenueCat subscription revenue on the same screen.",
+      },
+      {
+        type: "SoftwareApplication",
+        name: "RevenueCat",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "iOS, Android, Web",
+        description: "A subscription management platform for mobile apps.",
+      },
+    ],
+    keywords: [
+      "apple search ads not spending",
+      "asa campaign zero spend",
+      "why apple ads no impressions",
+      "apple search ads not delivering",
+    ],
+    hasBody: true,
+  },
+  {
+    slug: "apple-search-ads-view-through-installs",
+    title: "View-Through Installs in Apple Search Ads",
+    description:
+      "A view-through install is someone who saw the ad and downloaded without tapping. It is not a reason to scale a keyword nobody chose.",
+    author: { name: "Sam H", url: "https://www.linkedin.com/in/mghtut/" },
+    faq: [
+      {
+        question: "What is a view-through install in Apple Search Ads?",
+        answer:
+          "It is a new download or redownload from someone who saw your ad, did not tap it, and installed within one day.",
+      },
+      {
+        question: "What is a tap-through install in Apple Search Ads?",
+        answer:
+          "It is a new download or redownload from someone who tapped your ad and installed within 30 days.",
+      },
+      {
+        question: "Should I optimize Apple Search Ads for view-through installs?",
+        answer:
+          "No. Judge keywords on taps, tap-through installs, and revenue. View-throughs can flatter a keyword that nobody chose.",
+      },
+      {
+        question: "Do view-through installs last a week?",
+        answer:
+          "No. Apple counts view-through installs in a one-day window. Tap-through installs use a 30-day window.",
+      },
+    ],
+    about: [
+      { name: "Apple Search Ads" },
+      { name: "View-Through Installs" },
+      { name: "Tap-Through Installs" },
+    ],
+    mentions: [
+      {
+        type: "SoftwareApplication",
+        name: "AppSkale",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "Web",
+        description:
+          "An Apple Search Ads analytics tool that shows keyword-level spend and RevenueCat subscription revenue on the same screen.",
+      },
+      {
+        type: "SoftwareApplication",
+        name: "RevenueCat",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "iOS, Android, Web",
+        description: "A subscription management platform for mobile apps.",
+      },
+    ],
+    keywords: [
+      "apple search ads view through installs",
+      "asa tap through vs view through",
+      "view-through attribution apple ads",
+      "should I count view through installs",
+    ],
+    hasBody: true,
+  },
+  {
+    slug: "weekly-apple-search-ads-review",
+    title: "A Weekly Apple Search Ads Review for Indie Apps",
+    description:
+      "One hour a week is enough. Harvest search terms, protect brand, and change one lever you can still explain next week.",
+    author: { name: "Sam H", url: "https://www.linkedin.com/in/mghtut/" },
+    faq: [
+      {
+        question: "How often should I check Apple Search Ads?",
+        answer:
+          "Once a week is enough for a small account. Daily bid edits make it harder to see what worked.",
+      },
+      {
+        question: "What should a weekly ASA review include?",
+        answer:
+          "Confirm brand Exact is serving, read search terms, negative junk, promote clear winners to Exact, and make one budget or bid decision on a keyword with real spend.",
+      },
+      {
+        question: "Should I change bids every day in Apple Search Ads?",
+        answer:
+          "No. Change one lever at a time, and leave a keyword inside its trial window alone unless the search term is obviously wrong.",
+      },
+      {
+        question: "What should I ignore in a weekly ASA check?",
+        answer:
+          "Impression share on unproven head terms, and any plan to add a country or placement before Exact keywords are worth keeping.",
+      },
+    ],
+    about: [
+      { name: "Apple Search Ads" },
+      { name: "Campaign Optimization" },
+      { name: "Search Terms" },
+    ],
+    mentions: [
+      {
+        type: "SoftwareApplication",
+        name: "AppSkale",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "Web",
+        description:
+          "An Apple Search Ads analytics tool that shows keyword-level spend and RevenueCat subscription revenue on the same screen.",
+      },
+      {
+        type: "SoftwareApplication",
+        name: "RevenueCat",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "iOS, Android, Web",
+        description: "A subscription management platform for mobile apps.",
+      },
+    ],
+    keywords: [
+      "weekly apple search ads review",
+      "asa optimization routine",
+      "how often to check apple search ads",
+      "indie apple ads management",
+    ],
+    hasBody: true,
+  },
+  {
+    slug: "changing-app-store-metadata-while-apple-search-ads-run",
+    title: "Changing Your App Store Page While Apple Search Ads Are Running",
+    description:
+      "The product page is the ad. A name, subtitle, or screenshot change needs a day before you judge the keywords.",
+    author: { name: "Sam H", url: "https://www.linkedin.com/in/mghtut/" },
+    faq: [
+      {
+        question: "How fast do App Store metadata changes show in Apple Search Ads?",
+        answer:
+          "Apple says an edit can take up to two hours to appear on the ad in the App Store, and up to 24 hours to appear in the ad preview inside the ads account.",
+      },
+      {
+        question: "Should I change bids when I change my App Store subtitle?",
+        answer:
+          "No. Hold keywords, bids, and budget still so you can tell a page change from an auction change.",
+      },
+      {
+        question: "Does the App Store keyword field change my Apple Ads keywords?",
+        answer:
+          "No. It is a separate App Store search field. Apple does use title, description, and keywords when judging relevance, so edit it on its own day.",
+      },
+      {
+        question: "What should I measure after a product page change?",
+        answer:
+          "Tap-through rate and install rate on the Exact keywords you already buy, then revenue after the usual trial lag.",
+      },
+    ],
+    about: [
+      { name: "Apple Search Ads" },
+      { name: "App Store Metadata" },
+      { name: "Product Page" },
+    ],
+    mentions: [
+      {
+        type: "SoftwareApplication",
+        name: "AppSkale",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "Web",
+        description:
+          "An Apple Search Ads analytics tool that shows keyword-level spend and RevenueCat subscription revenue on the same screen.",
+      },
+      {
+        type: "SoftwareApplication",
+        name: "RevenueCat",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "iOS, Android, Web",
+        description: "A subscription management platform for mobile apps.",
+      },
+    ],
+    keywords: [
+      "change app store page apple search ads",
+      "asa metadata update delay",
+      "subtitle change apple ads",
+      "product page and apple search ads",
+    ],
+    hasBody: true,
+  },
+  {
+    slug: "apple-search-ads-iphone-vs-ipad",
+    title: "iPhone vs iPad in Apple Search Ads",
+    description:
+      "Start with both devices. Split iPhone and iPad only when conversion or revenue is actually different.",
+    author: { name: "Sam H", url: "https://www.linkedin.com/in/mghtut/" },
+    faq: [
+      {
+        question: "Should I separate iPhone and iPad in Apple Search Ads?",
+        answer:
+          "Not at the start. Apple defaults to every device your app supports. Split after one device converts or monetizes differently.",
+      },
+      {
+        question: "Does an iPhone ad group also show on iPod touch?",
+        answer:
+          "Yes. Apple says an ad set to iPhone may also show on iPod touch.",
+      },
+      {
+        question: "Is device targeting the same as age and gender targeting?",
+        answer:
+          "No. Age and gender only reach people with Personalized Ads on. Device type is a separate control for when iPhone and iPad economics differ.",
+      },
+      {
+        question: "When should I give iPad its own bid?",
+        answer:
+          "After a fair sample shows a different tap-through rate, install rate, or subscriber revenue. Change the device and the bid, not the keywords and the paywall in the same week.",
+      },
+    ],
+    about: [
+      { name: "Apple Search Ads" },
+      { name: "iPhone" },
+      { name: "iPad" },
+      { name: "Device Targeting" },
+    ],
+    mentions: [
+      {
+        type: "SoftwareApplication",
+        name: "AppSkale",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "Web",
+        description:
+          "An Apple Search Ads analytics tool that shows keyword-level spend and RevenueCat subscription revenue on the same screen.",
+      },
+      {
+        type: "SoftwareApplication",
+        name: "RevenueCat",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "iOS, Android, Web",
+        description: "A subscription management platform for mobile apps.",
+      },
+    ],
+    keywords: [
+      "apple search ads iphone vs ipad",
+      "asa device targeting",
+      "split ipad campaigns apple ads",
+      "ipod touch apple search ads",
+    ],
+    hasBody: true,
+  },
+  {
     slug: "apple-search-ads-cpa-cap",
     title: "Should You Set a CPA Cap in Apple Search Ads?",
     description:
