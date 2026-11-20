@@ -29,8 +29,6 @@ export function StructuredData() {
       {
         "@type": "Offer",
         name: "Enterprise",
-        price: "0",
-        priceCurrency: "USD",
         availability: "https://schema.org/InStock",
         url: `${SITE.url}/contact`,
       },
