@@ -55,6 +55,296 @@ export type BlogPost = {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "apple-search-ads-pre-order",
+    title: "Apple Search Ads for a Pre-Order",
+    description:
+      "A pre-order has taps, not subscribers. Use manual bids, a short Exact list, and wait until launch before you judge ROAS.",
+    author: { name: "Sam H", url: "https://www.linkedin.com/in/mghtut/" },
+    faq: [
+      {
+        question: "Can I use Maximize Conversions for a pre-order app?",
+        answer:
+          "No. Apple designs Maximize Conversions for post-launch campaigns. If the app is in pre-order, Apple recommends the manual bid strategy.",
+      },
+      {
+        question: "What should I measure on a pre-order campaign?",
+        answer:
+          "Taps and pre-orders. Trials, renewals, and ROAS are not available until the app is for sale.",
+      },
+      {
+        question: "Should I turn Search Match on before launch?",
+        answer:
+          "Not on a small account. Search Match will find queries you cannot tie to revenue yet. Use Exact brand and a few obvious category terms.",
+      },
+      {
+        question: "Should I scale keywords that collected pre-orders?",
+        answer:
+          "Not on launch day. Pre-orders are not a keyword ranking. Give those Exact terms a fresh window of installs, trials, and revenue after the app ships.",
+      },
+    ],
+    about: [
+      { name: "Apple Search Ads" },
+      { name: "Pre-Order" },
+      { name: "Manage Bids" },
+    ],
+    mentions: [
+      {
+        type: "SoftwareApplication",
+        name: "AppSkale",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "Web",
+        description:
+          "An Apple Search Ads analytics tool that shows keyword-level spend and RevenueCat subscription revenue on the same screen.",
+      },
+      {
+        type: "SoftwareApplication",
+        name: "RevenueCat",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "iOS, Android, Web",
+        description: "A subscription management platform for mobile apps.",
+      },
+    ],
+    keywords: [
+      "apple search ads pre-order",
+      "asa before app launch",
+      "maximize conversions pre-order",
+      "apple ads pre order campaign",
+    ],
+    hasBody: true,
+  },
+  {
+    slug: "apple-search-ads-suggested-bid",
+    title: "When to Ignore Apple’s Suggested Bid",
+    description:
+      "Apple’s suggested max CPT is a reference based on similar apps. It is not the price your subscribers can support.",
+    author: { name: "Sam H", url: "https://www.linkedin.com/in/mghtut/" },
+    faq: [
+      {
+        question: "What is Apple’s suggested max CPT bid?",
+        answer:
+          "It is a reference Apple shows when you create a Manage Bids campaign or ad group. It is based on what Apple knows about your app and what advertisers with similar apps are willing to pay.",
+      },
+      {
+        question: "Should I start every keyword at the suggested bid?",
+        answer:
+          "No. The suggestion raises the chance your ad is shown. It does not know your trial length or subscription price. Bid enough to learn on brand and proven Exact terms, and leave unproven head terms lower.",
+      },
+      {
+        question: "Does bidding under the suggestion mean the keyword is bad?",
+        answer:
+          "No. A bid far under the suggestion can produce zero impressions. That is a delivery problem. It is not a ROAS result.",
+      },
+      {
+        question: "When should I move toward the suggested bid?",
+        answer:
+          "After the keyword has impressions, taps, and revenue, and it still looks bid-limited. Your own history beats the suggestion.",
+      },
+    ],
+    about: [
+      { name: "Apple Search Ads" },
+      { name: "Suggested Bid" },
+      { name: "Max CPT" },
+    ],
+    mentions: [
+      {
+        type: "SoftwareApplication",
+        name: "AppSkale",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "Web",
+        description:
+          "An Apple Search Ads analytics tool that shows keyword-level spend and RevenueCat subscription revenue on the same screen.",
+      },
+      {
+        type: "SoftwareApplication",
+        name: "RevenueCat",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "iOS, Android, Web",
+        description: "A subscription management platform for mobile apps.",
+      },
+    ],
+    keywords: [
+      "apple search ads suggested bid",
+      "asa recommended max cpt",
+      "should I use apple ads bid suggestion",
+      "apple ads bid recommendations",
+    ],
+    hasBody: true,
+  },
+  {
+    slug: "subscription-price-change-apple-search-ads",
+    title: "Changing Your Subscription Price While Apple Search Ads Run",
+    description:
+      "A price change does not move CPT. Hold your bids until one trial cycle on the new price has had time to convert.",
+    author: { name: "Sam H", url: "https://www.linkedin.com/in/mghtut/" },
+    faq: [
+      {
+        question: "Does Apple Search Ads change my bids when I change my price?",
+        answer:
+          "No. The auction still sells taps. A higher or lower subscription price does not change your max CPT by itself.",
+      },
+      {
+        question: "Should I retune bids the day I change the subscription price?",
+        answer:
+          "No. Leave keywords, bids, budget, and the paywall layout alone until one trial cycle on the new price can convert.",
+      },
+      {
+        question: "Will CPI show the price change?",
+        answer:
+          "Not reliably. Install rate is about the product page and the query. ROAS is the column that should move, and only after new subscribers pay.",
+      },
+      {
+        question: "Which keywords feel a price increase first?",
+        answer:
+          "Cold category traffic usually feels it before people who searched your brand name. Compare those groups separately.",
+      },
+    ],
+    about: [
+      { name: "Apple Search Ads" },
+      { name: "Subscription Pricing" },
+      { name: "ROAS" },
+    ],
+    mentions: [
+      {
+        type: "SoftwareApplication",
+        name: "AppSkale",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "Web",
+        description:
+          "An Apple Search Ads analytics tool that shows keyword-level spend and RevenueCat subscription revenue on the same screen.",
+      },
+      {
+        type: "SoftwareApplication",
+        name: "RevenueCat",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "iOS, Android, Web",
+        description: "A subscription management platform for mobile apps.",
+      },
+    ],
+    keywords: [
+      "subscription price change apple search ads",
+      "asa roas after price increase",
+      "change app price while ads run",
+      "apple search ads pricing test",
+    ],
+    hasBody: true,
+  },
+  {
+    slug: "apple-search-ads-ad-variations",
+    title: "Ad Variations in Apple Search Ads",
+    description:
+      "A custom product page can match one keyword theme. Use it after that theme already pays, and make sure the assets match the campaign.",
+    author: { name: "Sam H", url: "https://www.linkedin.com/in/mghtut/" },
+    faq: [
+      {
+        question: "What is an ad variation in Apple Search Ads?",
+        answer:
+          "It is a search results ad built from a custom product page, so screenshots and promotional text can match a keyword theme instead of the default product page.",
+      },
+      {
+        question: "Why is my ad variation not running?",
+        answer:
+          "Apple will not run it if the custom product page assets are the wrong language or device for that ad group’s country, region, or targeted device. The status can show as incompatible or on hold.",
+      },
+      {
+        question: "Should I build a custom page for every keyword?",
+        answer:
+          "No. Build one variation for a theme that already produces trials or revenue. Leave unproven terms on the default page.",
+      },
+      {
+        question: "Do Today tab ads use the same variations?",
+        answer:
+          "Today tab ads use a custom product page, and the icon, name, subtitle, and page assets have to be approved before the ad can run. Start with search results.",
+      },
+    ],
+    about: [
+      { name: "Apple Search Ads" },
+      { name: "Ad Variations" },
+      { name: "Custom Product Pages" },
+    ],
+    mentions: [
+      {
+        type: "SoftwareApplication",
+        name: "AppSkale",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "Web",
+        description:
+          "An Apple Search Ads analytics tool that shows keyword-level spend and RevenueCat subscription revenue on the same screen.",
+      },
+      {
+        type: "SoftwareApplication",
+        name: "RevenueCat",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "iOS, Android, Web",
+        description: "A subscription management platform for mobile apps.",
+      },
+    ],
+    keywords: [
+      "apple search ads ad variations",
+      "custom product page apple ads",
+      "asa ad variation not running",
+      "apple ads custom ad",
+    ],
+    hasBody: true,
+  },
+  {
+    slug: "apple-search-ads-suddenly-stopped-spending",
+    title: "Why Your Apple Search Ads Campaign Suddenly Stopped Spending",
+    description:
+      "A campaign that spent yesterday and is quiet today has a closed door: an end date, a daily cap, a bid still updating, or an ad Apple will not run.",
+    author: { name: "Sam H", url: "https://www.linkedin.com/in/mghtut/" },
+    faq: [
+      {
+        question: "Why did my Apple Search Ads campaign stop spending overnight?",
+        answer:
+          "Check an end date on the campaign or on every ad group, a daily budget that was already hit, a max CPT change that has not landed yet, an ad variation Apple cannot run, or audience settings you just narrowed.",
+      },
+      {
+        question: "Do ad group end dates stop the whole campaign?",
+        answer:
+          "Yes, if every ad group in the campaign has an end date. Apple stops spend and stops showing ads once all of those end dates have been reached.",
+      },
+      {
+        question: "Should I raise the budget when spend drops to zero?",
+        answer:
+          "Only if the daily cap is what stopped a campaign that was already profitable. A higher budget does not fix an ended schedule, a bid that no longer clears, or a page Apple will not run.",
+      },
+      {
+        question: "How long does a bid change take?",
+        answer:
+          "Apple says a max CPT update at the ad group or keyword level may not take effect right away. Do not treat the first quiet hours as a dead keyword.",
+      },
+    ],
+    about: [
+      { name: "Apple Search Ads" },
+      { name: "Campaign Delivery" },
+      { name: "Ad Scheduling" },
+    ],
+    mentions: [
+      {
+        type: "SoftwareApplication",
+        name: "AppSkale",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "Web",
+        description:
+          "An Apple Search Ads analytics tool that shows keyword-level spend and RevenueCat subscription revenue on the same screen.",
+      },
+      {
+        type: "SoftwareApplication",
+        name: "RevenueCat",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "iOS, Android, Web",
+        description: "A subscription management platform for mobile apps.",
+      },
+    ],
+    keywords: [
+      "apple search ads stopped spending",
+      "asa campaign stopped overnight",
+      "apple ads no spend today",
+      "ad group end date stops campaign",
+    ],
+    hasBody: true,
+  },
+  {
     slug: "apple-search-ads-campaign-not-spending",
     title: "Why Your Apple Search Ads Campaign Is Not Spending",
     description:

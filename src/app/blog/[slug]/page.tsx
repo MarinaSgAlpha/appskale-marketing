@@ -19,6 +19,11 @@ import { KeywordAudit30DayBody } from "@/components/blog/posts/apple-search-ads-
 import { RoasByCountryBody } from "@/components/blog/posts/apple-search-ads-roas-by-country";
 import { AppsFlyerAlternativeIndieDevsBody } from "@/components/blog/posts/appsflyer-alternative-indie-devs";
 import { SpendVsOrganicRankBody } from "@/components/blog/posts/does-apple-search-ads-spend-actually-affect-your-organic-app-store-ranking";
+import { AppleSearchAdsPreOrderBody } from "@/components/blog/posts/apple-search-ads-pre-order";
+import { AppleSearchAdsSuggestedBidBody } from "@/components/blog/posts/apple-search-ads-suggested-bid";
+import { SubscriptionPriceChangeAppleSearchAdsBody } from "@/components/blog/posts/subscription-price-change-apple-search-ads";
+import { AppleSearchAdsAdVariationsBody } from "@/components/blog/posts/apple-search-ads-ad-variations";
+import { AppleSearchAdsSuddenlyStoppedSpendingBody } from "@/components/blog/posts/apple-search-ads-suddenly-stopped-spending";
 import { AppleSearchAdsCampaignNotSpendingBody } from "@/components/blog/posts/apple-search-ads-campaign-not-spending";
 import { AppleSearchAdsViewThroughInstallsBody } from "@/components/blog/posts/apple-search-ads-view-through-installs";
 import { WeeklyAppleSearchAdsReviewBody } from "@/components/blog/posts/weekly-apple-search-ads-review";
@@ -68,6 +73,13 @@ import { LongTailKeywordsRankBody } from "@/components/blog/posts/long-tail-keyw
 type Params = { slug: string };
 
 const POST_BODIES: Record<string, ComponentType> = {
+  "apple-search-ads-pre-order": AppleSearchAdsPreOrderBody,
+  "apple-search-ads-suggested-bid": AppleSearchAdsSuggestedBidBody,
+  "subscription-price-change-apple-search-ads":
+    SubscriptionPriceChangeAppleSearchAdsBody,
+  "apple-search-ads-ad-variations": AppleSearchAdsAdVariationsBody,
+  "apple-search-ads-suddenly-stopped-spending":
+    AppleSearchAdsSuddenlyStoppedSpendingBody,
   "apple-search-ads-campaign-not-spending":
     AppleSearchAdsCampaignNotSpendingBody,
   "apple-search-ads-view-through-installs":
