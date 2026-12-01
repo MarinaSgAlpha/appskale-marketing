@@ -19,6 +19,11 @@ import { KeywordAudit30DayBody } from "@/components/blog/posts/apple-search-ads-
 import { RoasByCountryBody } from "@/components/blog/posts/apple-search-ads-roas-by-country";
 import { AppsFlyerAlternativeIndieDevsBody } from "@/components/blog/posts/appsflyer-alternative-indie-devs";
 import { SpendVsOrganicRankBody } from "@/components/blog/posts/does-apple-search-ads-spend-actually-affect-your-organic-app-store-ranking";
+import { AppleSearchAdsRedownloadsBody } from "@/components/blog/posts/apple-search-ads-redownloads";
+import { AppleSearchAdsReportingDelayBody } from "@/components/blog/posts/apple-search-ads-reporting-delay";
+import { PauseDontRemoveAppleSearchAdsBody } from "@/components/blog/posts/pause-dont-remove-apple-search-ads";
+import { AppleSearchAdsSearchPopularityBody } from "@/components/blog/posts/apple-search-ads-search-popularity";
+import { AppleSearchAdsRecommendationsBody } from "@/components/blog/posts/apple-search-ads-recommendations";
 import { AppleSearchAdsPreOrderBody } from "@/components/blog/posts/apple-search-ads-pre-order";
 import { AppleSearchAdsSuggestedBidBody } from "@/components/blog/posts/apple-search-ads-suggested-bid";
 import { SubscriptionPriceChangeAppleSearchAdsBody } from "@/components/blog/posts/subscription-price-change-apple-search-ads";
@@ -73,6 +78,11 @@ import { LongTailKeywordsRankBody } from "@/components/blog/posts/long-tail-keyw
 type Params = { slug: string };
 
 const POST_BODIES: Record<string, ComponentType> = {
+  "apple-search-ads-redownloads": AppleSearchAdsRedownloadsBody,
+  "apple-search-ads-reporting-delay": AppleSearchAdsReportingDelayBody,
+  "pause-dont-remove-apple-search-ads": PauseDontRemoveAppleSearchAdsBody,
+  "apple-search-ads-search-popularity": AppleSearchAdsSearchPopularityBody,
+  "apple-search-ads-recommendations": AppleSearchAdsRecommendationsBody,
   "apple-search-ads-pre-order": AppleSearchAdsPreOrderBody,
   "apple-search-ads-suggested-bid": AppleSearchAdsSuggestedBidBody,
   "subscription-price-change-apple-search-ads":

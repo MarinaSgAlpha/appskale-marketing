@@ -55,6 +55,296 @@ export type BlogPost = {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "apple-search-ads-redownloads",
+    title: "Redownloads Are Installs in Apple Search Ads",
+    description:
+      "Tap-through installs include people who already had your app. Read New Downloads and Redownloads before you scale a cheap CPI.",
+    author: { name: "Sam H", url: "https://www.linkedin.com/in/mghtut/" },
+    faq: [
+      {
+        question: "Do Apple Search Ads installs include redownloads?",
+        answer:
+          "Yes. Installs (Tap-Through) are new downloads plus redownloads from people who tapped the ad, counted inside a 30-day window.",
+      },
+      {
+        question: "What is a redownload in Apple Search Ads?",
+        answer:
+          "Someone who downloaded your app, deleted it, and downloaded it again on the same device or a different one after an ad tap or view.",
+      },
+      {
+        question: "Should I optimize for redownloads?",
+        answer:
+          "Only if those people pay again. A cheap CPI full of former users is not new acquisition. Check the New Downloads column and your revenue.",
+      },
+      {
+        question: "How long is the redownload window?",
+        answer:
+          "A tap-through redownload is counted within 30 days of the tap. A view-through redownload is counted within one day of the view.",
+      },
+    ],
+    about: [
+      { name: "Apple Search Ads" },
+      { name: "Redownloads" },
+      { name: "New Downloads" },
+    ],
+    mentions: [
+      {
+        type: "SoftwareApplication",
+        name: "AppSkale",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "Web",
+        description:
+          "An Apple Search Ads analytics tool that shows keyword-level spend and RevenueCat subscription revenue on the same screen.",
+      },
+      {
+        type: "SoftwareApplication",
+        name: "RevenueCat",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "iOS, Android, Web",
+        description: "A subscription management platform for mobile apps.",
+      },
+    ],
+    keywords: [
+      "apple search ads redownloads",
+      "asa new downloads vs redownloads",
+      "apple ads install includes redownload",
+      "cheap cpi returning users",
+    ],
+    hasBody: true,
+  },
+  {
+    slug: "apple-search-ads-reporting-delay",
+    title: "Why Today’s Apple Search Ads Numbers Are Incomplete",
+    description:
+      "The dashboard hides today by default, and a new campaign can take 24 to 48 hours before performance data shows up.",
+    author: { name: "Sam H", url: "https://www.linkedin.com/in/mghtut/" },
+    faq: [
+      {
+        question: "Why can’t I see today’s Apple Search Ads spend?",
+        answer:
+          "The Campaigns dashboard defaults to the last seven days and excludes the current day. Choose Today if you want the current day.",
+      },
+      {
+        question: "How long does a new Apple Search Ads campaign take to report?",
+        answer:
+          "Apple says performance data may take 24 to 48 hours to gather after you activate a campaign, and recommends several days before major changes.",
+      },
+      {
+        question: "Which time zone do Apple Search Ads reports use?",
+        answer:
+          "The time zone on the Apple Ads account. You can switch the footer menu to UTC to line reports up with billing. Search terms, age, gender, and location reports are not available in UTC.",
+      },
+      {
+        question: "Can I see daily data for a long Apple Search Ads range?",
+        answer:
+          "On the Charts dashboard, a range longer than 30 days can only be viewed by week.",
+      },
+    ],
+    about: [
+      { name: "Apple Search Ads" },
+      { name: "Reporting" },
+      { name: "Campaign Measurement" },
+    ],
+    mentions: [
+      {
+        type: "SoftwareApplication",
+        name: "AppSkale",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "Web",
+        description:
+          "An Apple Search Ads analytics tool that shows keyword-level spend and RevenueCat subscription revenue on the same screen.",
+      },
+      {
+        type: "SoftwareApplication",
+        name: "RevenueCat",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "iOS, Android, Web",
+        description: "A subscription management platform for mobile apps.",
+      },
+    ],
+    keywords: [
+      "apple search ads reporting delay",
+      "asa data not updating",
+      "apple ads dashboard excludes today",
+      "how long for apple ads data",
+    ],
+    hasBody: true,
+  },
+  {
+    slug: "pause-dont-remove-apple-search-ads",
+    title: "Pause an Apple Search Ads Campaign Before You Remove It",
+    description:
+      "Pause is reversible. Remove is permanent. Apple keeps the history and will not let you restore or edit a removed campaign.",
+    author: { name: "Sam H", url: "https://www.linkedin.com/in/mghtut/" },
+    faq: [
+      {
+        question: "Can I restore a removed Apple Search Ads campaign?",
+        answer:
+          "No. Removing a campaign is permanent. You can still view and download its history. You cannot restore it, modify it, or start those ads again.",
+      },
+      {
+        question: "Does pausing stop Apple Search Ads immediately?",
+        answer:
+          "Not always. Apple says a paused campaign may still show some ads for a few hours.",
+      },
+      {
+        question: "Can I remove the automatic Maximize Conversions ad group?",
+        answer:
+          "No. Apple does not let you remove the ad group it creates for a Maximize Conversions search results campaign.",
+      },
+      {
+        question: "Should I create campaigns as paused?",
+        answer:
+          "Yes, if you are not ready to spend. A campaign left running will start automatically when a valid payment method is added to the account.",
+      },
+    ],
+    about: [
+      { name: "Apple Search Ads" },
+      { name: "Campaign Status" },
+      { name: "Pause" },
+    ],
+    mentions: [
+      {
+        type: "SoftwareApplication",
+        name: "AppSkale",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "Web",
+        description:
+          "An Apple Search Ads analytics tool that shows keyword-level spend and RevenueCat subscription revenue on the same screen.",
+      },
+      {
+        type: "SoftwareApplication",
+        name: "RevenueCat",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "iOS, Android, Web",
+        description: "A subscription management platform for mobile apps.",
+      },
+    ],
+    keywords: [
+      "pause vs remove apple search ads",
+      "delete apple ads campaign",
+      "restore removed asa campaign",
+      "pause apple search ads campaign",
+    ],
+    hasBody: true,
+  },
+  {
+    slug: "apple-search-ads-search-popularity",
+    title: "Search Popularity Is Not a Bid",
+    description:
+      "Apple’s search popularity score runs from 1 to 5. It says which words people type. It does not say what a tap is worth.",
+    author: { name: "Sam H", url: "https://www.linkedin.com/in/mghtut/" },
+    faq: [
+      {
+        question: "What is search popularity in Apple Search Ads?",
+        answer:
+          "A relative score from 1 to 5 based on App Store searches. Five is the most popular. It is not a search-volume count.",
+      },
+      {
+        question: "Where do I see search popularity?",
+        answer:
+          "In the keyword suggestion tool and on keyword and bid recommendations.",
+      },
+      {
+        question: "Should I bid more because a keyword is a 5?",
+        answer:
+          "No. A 5 only means more people search it than a lower score. Relevance and revenue still decide whether you should pay for the tap.",
+      },
+      {
+        question: "Can a low search popularity keyword be worth bidding on?",
+        answer:
+          "Yes. A specific Exact term with a low score can be the query that matches the product, even when a popular head term does not.",
+      },
+    ],
+    about: [
+      { name: "Apple Search Ads" },
+      { name: "Search Popularity" },
+      { name: "Keywords" },
+    ],
+    mentions: [
+      {
+        type: "SoftwareApplication",
+        name: "AppSkale",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "Web",
+        description:
+          "An Apple Search Ads analytics tool that shows keyword-level spend and RevenueCat subscription revenue on the same screen.",
+      },
+      {
+        type: "SoftwareApplication",
+        name: "RevenueCat",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "iOS, Android, Web",
+        description: "A subscription management platform for mobile apps.",
+      },
+    ],
+    keywords: [
+      "apple search ads search popularity",
+      "asa keyword popularity 1 to 5",
+      "apple ads keyword score",
+      "search popularity vs bid",
+    ],
+    hasBody: true,
+  },
+  {
+    slug: "apple-search-ads-recommendations",
+    title: "Do Not Apply Every Apple Ads Recommendation",
+    description:
+      "The Recommendations page estimates installs, spend, and CPA over seven days. It does not know which keywords make subscribers.",
+    author: { name: "Sam H", url: "https://www.linkedin.com/in/mghtut/" },
+    faq: [
+      {
+        question: "What is the Apple Ads Recommendations page?",
+        answer:
+          "A page in the campaign dashboards that lists keyword, bid, target CPA, and daily budget recommendations. Apple updates it daily.",
+      },
+      {
+        question: "Are Apple Ads recommendation estimates guaranteed?",
+        answer:
+          "No. Estimated installs, spend, and average CPA are seven-day figures based on historical data if you apply the recommendation.",
+      },
+      {
+        question: "Why don’t I see bid recommendations?",
+        answer:
+          "Bid recommendations are only for Exact match in Manage Bids search results campaigns. Broad match or Search Match alone will not show them.",
+      },
+      {
+        question: "Should I raise my budget because Apple recommended it?",
+        answer:
+          "Only if a keyword you want is already profitable and hitting the daily cap. A budget recommendation is not that evidence by itself.",
+      },
+    ],
+    about: [
+      { name: "Apple Search Ads" },
+      { name: "Recommendations" },
+      { name: "Keyword Bids" },
+    ],
+    mentions: [
+      {
+        type: "SoftwareApplication",
+        name: "AppSkale",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "Web",
+        description:
+          "An Apple Search Ads analytics tool that shows keyword-level spend and RevenueCat subscription revenue on the same screen.",
+      },
+      {
+        type: "SoftwareApplication",
+        name: "RevenueCat",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "iOS, Android, Web",
+        description: "A subscription management platform for mobile apps.",
+      },
+    ],
+    keywords: [
+      "apple ads recommendations",
+      "apple search ads keyword recommendations",
+      "asa bid recommendations",
+      "should I apply apple ads recommendations",
+    ],
+    hasBody: true,
+  },
+  {
     slug: "apple-search-ads-pre-order",
     title: "Apple Search Ads for a Pre-Order",
     description:
