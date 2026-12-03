@@ -55,6 +55,296 @@ export type BlogPost = {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "apple-search-ads-daily-budget-is-an-average",
+    title: "Apple Search Ads Daily Budget Is a Monthly Average",
+    description:
+      "The daily budget can be exceeded on a busy day. Apple caps the month at that amount times 30.4.",
+    author: { name: "Sam H", url: "https://www.linkedin.com/in/mghtut/" },
+    faq: [
+      {
+        question: "Can Apple Search Ads spend more than my daily budget in one day?",
+        answer:
+          "Yes. Apple treats the daily budget as an average across the month. On days with more download opportunities, spend can go over that amount.",
+      },
+      {
+        question: "What is the monthly limit for an Apple Search Ads daily budget?",
+        answer:
+          "Your monthly spend will not be more than the daily budget times 30.4. Apple’s example is a $100 daily budget, which caps the month at $3,040.",
+      },
+      {
+        question: "What happens if I lower the daily budget below today’s spend?",
+        answer:
+          "The campaign stops serving until the next day. A budget change otherwise typically takes effect the same day.",
+      },
+      {
+        question: "Do Apple Search Ads campaigns still use a lifetime budget?",
+        answer:
+          "No. Campaigns that used a lifetime budget were paused in June 2026. Campaigns that used both were switched to a daily budget only.",
+      },
+    ],
+    about: [
+      { name: "Apple Search Ads" },
+      { name: "Daily Budget" },
+      { name: "Campaign Spend" },
+    ],
+    mentions: [
+      {
+        type: "SoftwareApplication",
+        name: "AppSkale",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "Web",
+        description:
+          "An Apple Search Ads analytics tool that shows keyword-level spend and RevenueCat subscription revenue on the same screen.",
+      },
+      {
+        type: "SoftwareApplication",
+        name: "RevenueCat",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "iOS, Android, Web",
+        description: "A subscription management platform for mobile apps.",
+      },
+    ],
+    keywords: [
+      "apple search ads daily budget exceeded",
+      "asa daily budget 30.4",
+      "apple ads monthly spend cap",
+      "apple ads lifetime budget",
+    ],
+    hasBody: true,
+  },
+  {
+    slug: "apple-search-ads-match-type-cant-change",
+    title: "How to Change an Apple Search Ads Match Type",
+    description:
+      "After you save a keyword, its match type is fixed. Pause it and add it again. The new row starts with empty history.",
+    author: { name: "Sam H", url: "https://www.linkedin.com/in/mghtut/" },
+    faq: [
+      {
+        question: "Can I switch an Apple Search Ads keyword from Broad to Exact?",
+        answer:
+          "Not on the same row. Apple says match type cannot be changed after a keyword is saved. Pause it and add it again with the other match type.",
+      },
+      {
+        question: "What match type do new Apple Search Ads keywords use?",
+        answer:
+          "Broad match. Exact match is the default for negative keywords.",
+      },
+      {
+        question: "Does Exact match only show for the exact words I typed?",
+        answer:
+          "No. Exact match can include misspellings, plurals, rearranged words, translations, and other close variants. It is tighter than Broad match.",
+      },
+      {
+        question: "Does an Exact negative block close variants?",
+        answer:
+          "No. An Exact negative blocks that specific phrase. It does not block a different word order or other close variants.",
+      },
+    ],
+    about: [
+      { name: "Apple Search Ads" },
+      { name: "Match Types" },
+      { name: "Keywords" },
+    ],
+    mentions: [
+      {
+        type: "SoftwareApplication",
+        name: "AppSkale",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "Web",
+        description:
+          "An Apple Search Ads analytics tool that shows keyword-level spend and RevenueCat subscription revenue on the same screen.",
+      },
+      {
+        type: "SoftwareApplication",
+        name: "RevenueCat",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "iOS, Android, Web",
+        description: "A subscription management platform for mobile apps.",
+      },
+    ],
+    keywords: [
+      "change apple search ads match type",
+      "asa exact to broad",
+      "apple ads keyword match type locked",
+      "exact match close variants apple ads",
+    ],
+    hasBody: true,
+  },
+  {
+    slug: "apple-search-ads-open-button",
+    title: "Open-Button Taps in Apple Search Ads",
+    description:
+      "People who already have your app see Open, not Get. On Advanced, that tap is still billed, and it is not a new download.",
+    author: { name: "Sam H", url: "https://www.linkedin.com/in/mghtut/" },
+    faq: [
+      {
+        question: "Why do people see Open on my Apple Search Ads ad?",
+        answer:
+          "The app is already on that device. If they had it before but it is not on this device, they see a redownload icon instead.",
+      },
+      {
+        question: "Do I pay for an Open tap in Apple Search Ads?",
+        answer:
+          "On Apple Ads Advanced, yes. Advanced bills a tap. An Open tap is not a new download.",
+      },
+      {
+        question: "Does a low install rate mean my product page failed?",
+        answer:
+          "Not always. Open taps increase taps without increasing installs, which pulls conversion rate down. Check brand terms and revenue before you blame the page.",
+      },
+      {
+        question: "How do I stop buying taps from people who already have the app?",
+        answer:
+          "Use the New users customer type when the goal is first-time downloads. All users includes current customers. New users is leaky, so a few returning people can still appear.",
+      },
+    ],
+    about: [
+      { name: "Apple Search Ads" },
+      { name: "Open Button" },
+      { name: "Customer Types" },
+    ],
+    mentions: [
+      {
+        type: "SoftwareApplication",
+        name: "AppSkale",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "Web",
+        description:
+          "An Apple Search Ads analytics tool that shows keyword-level spend and RevenueCat subscription revenue on the same screen.",
+      },
+      {
+        type: "SoftwareApplication",
+        name: "RevenueCat",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "iOS, Android, Web",
+        description: "A subscription management platform for mobile apps.",
+      },
+    ],
+    keywords: [
+      "apple search ads open button",
+      "asa taps without installs",
+      "apple ads existing users",
+      "why apple ads conversion rate dropped",
+    ],
+    hasBody: true,
+  },
+  {
+    slug: "apple-search-ads-install-is-a-download",
+    title: "Apple Search Ads Counts the Download",
+    description:
+      "An Apple Ads install is an App Store download, not an app open. RevenueCat can only see someone who launches the app.",
+    author: { name: "Sam H", url: "https://www.linkedin.com/in/mghtut/" },
+    faq: [
+      {
+        question: "What does Apple Search Ads count as an install?",
+        answer:
+          "A new download or redownload recorded by the App Store. A tap-through install counts for 30 days after the tap. A view-through install counts for one day after the view.",
+      },
+      {
+        question: "Why do Apple Search Ads installs exceed RevenueCat users?",
+        answer:
+          "Apple counts the download. A subscription platform counts people who open the app and send events. Someone who never launches is an Apple install with no trial and no revenue.",
+      },
+      {
+        question: "Should the two dashboards match exactly?",
+        answer:
+          "No. Redownloads, view-throughs, and different attribution windows keep the counts apart. Decide from opens and revenue.",
+      },
+      {
+        question: "When should I worry about the gap?",
+        answer:
+          "When a keyword keeps producing Apple installs and still has no opens after a full trial window. That is a page or first-run problem, not a bid to raise.",
+      },
+    ],
+    about: [
+      { name: "Apple Search Ads" },
+      { name: "Attribution" },
+      { name: "Installs" },
+    ],
+    mentions: [
+      {
+        type: "SoftwareApplication",
+        name: "AppSkale",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "Web",
+        description:
+          "An Apple Search Ads analytics tool that shows keyword-level spend and RevenueCat subscription revenue on the same screen.",
+      },
+      {
+        type: "SoftwareApplication",
+        name: "RevenueCat",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "iOS, Android, Web",
+        description: "A subscription management platform for mobile apps.",
+      },
+    ],
+    keywords: [
+      "apple search ads install vs open",
+      "asa installs higher than revenuecat",
+      "apple ads download attribution",
+      "apple search ads first open",
+    ],
+    hasBody: true,
+  },
+  {
+    slug: "apple-search-ads-no-ad-copy",
+    title: "Your Apple Search Ads Creative Is the Product Page",
+    description:
+      "Search results ads have no headline field. Apple builds the ad from your App Store name, icon, subtitle, and screenshots.",
+    author: { name: "Sam H", url: "https://www.linkedin.com/in/mghtut/" },
+    faq: [
+      {
+        question: "Can I write a headline for an Apple Search Ads search result?",
+        answer:
+          "No. The default ad uses your App Store product page. A custom product page is how you change screenshots and promotional text for one keyword theme.",
+      },
+      {
+        question: "How fast does a product page edit show in the ad?",
+        answer:
+          "Up to two hours on the App Store ad, and up to 24 hours in the ad preview inside your Apple Ads account.",
+      },
+      {
+        question: "Do Apple Search Ads deep links work on every iPhone?",
+        answer:
+          "Search results ad variations can deep link on iOS and iPadOS 18 and later. A deep link does not replace a clear first screenshot.",
+      },
+      {
+        question: "Which placement should I use if I only have a product page?",
+        answer:
+          "Search results. Today tab ads need an approved custom product page. Search tab and product-page ads also use your existing assets, and they are not where you learn which query paid.",
+      },
+    ],
+    about: [
+      { name: "Apple Search Ads" },
+      { name: "Product Page" },
+      { name: "Ad Creative" },
+    ],
+    mentions: [
+      {
+        type: "SoftwareApplication",
+        name: "AppSkale",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "Web",
+        description:
+          "An Apple Search Ads analytics tool that shows keyword-level spend and RevenueCat subscription revenue on the same screen.",
+      },
+      {
+        type: "SoftwareApplication",
+        name: "RevenueCat",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "iOS, Android, Web",
+        description: "A subscription management platform for mobile apps.",
+      },
+    ],
+    keywords: [
+      "apple search ads ad copy",
+      "asa product page creative",
+      "apple ads no headline",
+      "custom product page search results ad",
+    ],
+    hasBody: true,
+  },
+  {
     slug: "apple-search-ads-redownloads",
     title: "Redownloads Are Installs in Apple Search Ads",
     description:

@@ -19,6 +19,11 @@ import { KeywordAudit30DayBody } from "@/components/blog/posts/apple-search-ads-
 import { RoasByCountryBody } from "@/components/blog/posts/apple-search-ads-roas-by-country";
 import { AppsFlyerAlternativeIndieDevsBody } from "@/components/blog/posts/appsflyer-alternative-indie-devs";
 import { SpendVsOrganicRankBody } from "@/components/blog/posts/does-apple-search-ads-spend-actually-affect-your-organic-app-store-ranking";
+import { AppleSearchAdsDailyBudgetIsAnAverageBody } from "@/components/blog/posts/apple-search-ads-daily-budget-is-an-average";
+import { AppleSearchAdsMatchTypeCantChangeBody } from "@/components/blog/posts/apple-search-ads-match-type-cant-change";
+import { AppleSearchAdsOpenButtonBody } from "@/components/blog/posts/apple-search-ads-open-button";
+import { AppleSearchAdsInstallIsADownloadBody } from "@/components/blog/posts/apple-search-ads-install-is-a-download";
+import { AppleSearchAdsNoAdCopyBody } from "@/components/blog/posts/apple-search-ads-no-ad-copy";
 import { AppleSearchAdsRedownloadsBody } from "@/components/blog/posts/apple-search-ads-redownloads";
 import { AppleSearchAdsReportingDelayBody } from "@/components/blog/posts/apple-search-ads-reporting-delay";
 import { PauseDontRemoveAppleSearchAdsBody } from "@/components/blog/posts/pause-dont-remove-apple-search-ads";
@@ -78,6 +83,14 @@ import { LongTailKeywordsRankBody } from "@/components/blog/posts/long-tail-keyw
 type Params = { slug: string };
 
 const POST_BODIES: Record<string, ComponentType> = {
+  "apple-search-ads-daily-budget-is-an-average":
+    AppleSearchAdsDailyBudgetIsAnAverageBody,
+  "apple-search-ads-match-type-cant-change":
+    AppleSearchAdsMatchTypeCantChangeBody,
+  "apple-search-ads-open-button": AppleSearchAdsOpenButtonBody,
+  "apple-search-ads-install-is-a-download":
+    AppleSearchAdsInstallIsADownloadBody,
+  "apple-search-ads-no-ad-copy": AppleSearchAdsNoAdCopyBody,
   "apple-search-ads-redownloads": AppleSearchAdsRedownloadsBody,
   "apple-search-ads-reporting-delay": AppleSearchAdsReportingDelayBody,
   "pause-dont-remove-apple-search-ads": PauseDontRemoveAppleSearchAdsBody,
