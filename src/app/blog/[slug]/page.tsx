@@ -19,6 +19,11 @@ import { KeywordAudit30DayBody } from "@/components/blog/posts/apple-search-ads-
 import { RoasByCountryBody } from "@/components/blog/posts/apple-search-ads-roas-by-country";
 import { AppsFlyerAlternativeIndieDevsBody } from "@/components/blog/posts/appsflyer-alternative-indie-devs";
 import { SpendVsOrganicRankBody } from "@/components/blog/posts/does-apple-search-ads-spend-actually-affect-your-organic-app-store-ranking";
+import { AppleSearchAdsCpaTotalVsTapThroughBody } from "@/components/blog/posts/apple-search-ads-cpa-total-vs-tap-through";
+import { AppleSearchAdsKeywordBidVsAdGroupBidBody } from "@/components/blog/posts/apple-search-ads-keyword-bid-vs-ad-group-bid";
+import { AppleSearchAdsRelevanceBody } from "@/components/blog/posts/apple-search-ads-relevance";
+import { AppleSearchAdsOneCampaignOnePlacementBody } from "@/components/blog/posts/apple-search-ads-one-campaign-one-placement";
+import { AppleSearchAdsTodayTabIphoneOnlyBody } from "@/components/blog/posts/apple-search-ads-today-tab-iphone-only";
 import { AppleSearchAdsDailyBudgetIsAnAverageBody } from "@/components/blog/posts/apple-search-ads-daily-budget-is-an-average";
 import { AppleSearchAdsMatchTypeCantChangeBody } from "@/components/blog/posts/apple-search-ads-match-type-cant-change";
 import { AppleSearchAdsOpenButtonBody } from "@/components/blog/posts/apple-search-ads-open-button";
@@ -83,6 +88,15 @@ import { LongTailKeywordsRankBody } from "@/components/blog/posts/long-tail-keyw
 type Params = { slug: string };
 
 const POST_BODIES: Record<string, ComponentType> = {
+  "apple-search-ads-cpa-total-vs-tap-through":
+    AppleSearchAdsCpaTotalVsTapThroughBody,
+  "apple-search-ads-keyword-bid-vs-ad-group-bid":
+    AppleSearchAdsKeywordBidVsAdGroupBidBody,
+  "apple-search-ads-relevance": AppleSearchAdsRelevanceBody,
+  "apple-search-ads-one-campaign-one-placement":
+    AppleSearchAdsOneCampaignOnePlacementBody,
+  "apple-search-ads-today-tab-iphone-only":
+    AppleSearchAdsTodayTabIphoneOnlyBody,
   "apple-search-ads-daily-budget-is-an-average":
     AppleSearchAdsDailyBudgetIsAnAverageBody,
   "apple-search-ads-match-type-cant-change":

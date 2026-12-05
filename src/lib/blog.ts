@@ -55,6 +55,296 @@ export type BlogPost = {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "apple-search-ads-cpa-total-vs-tap-through",
+    title: "Sort Apple Search Ads by Tap-Through CPA",
+    description:
+      "Avg CPA (Total) divides your spend by taps and views. It looks cheaper than the installs people actually chose.",
+    author: { name: "Sam H", url: "https://www.linkedin.com/in/mghtut/" },
+    faq: [
+      {
+        question: "What is the difference between Avg CPA (Total) and Avg CPA (Tap-Through)?",
+        answer:
+          "Tap-through CPA is spend divided by installs from taps. Total CPA is the same spend divided by installs from both taps and views, so it is lower whenever view-through installs exist.",
+      },
+      {
+        question: "Why is my Apple Search Ads conversion rate over 100%?",
+        answer:
+          "CR (Total) puts view-through installs in the numerator and divides by taps. A few taps plus many view-throughs can produce a rate no product page could earn. Use CR (Tap-Through).",
+      },
+      {
+        question: "Should I scale a keyword with a low total CPA?",
+        answer:
+          "Only if tap-through CPA and revenue still look fine. A low total CPA can be view-through installs added to spend you already paid for taps.",
+      },
+      {
+        question: "Do view-through installs count for a month?",
+        answer:
+          "No. Apple counts a view-through install within one day of the view. A tap-through install counts within 30 days of the tap.",
+      },
+    ],
+    about: [
+      { name: "Apple Search Ads" },
+      { name: "Cost Per Acquisition" },
+      { name: "Tap-Through Installs" },
+    ],
+    mentions: [
+      {
+        type: "SoftwareApplication",
+        name: "AppSkale",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "Web",
+        description:
+          "An Apple Search Ads analytics tool that shows keyword-level spend and RevenueCat subscription revenue on the same screen.",
+      },
+      {
+        type: "SoftwareApplication",
+        name: "RevenueCat",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "iOS, Android, Web",
+        description: "A subscription management platform for mobile apps.",
+      },
+    ],
+    keywords: [
+      "apple search ads cpa total vs tap through",
+      "avg cpa total apple ads",
+      "asa conversion rate over 100",
+      "which cpa column apple search ads",
+    ],
+    hasBody: true,
+  },
+  {
+    slug: "apple-search-ads-keyword-bid-vs-ad-group-bid",
+    title: "A Keyword Bid Overrides the Ad Group Default",
+    description:
+      "Once a keyword has its own max CPT, changing the ad group default leaves that keyword where it is. New keywords still inherit the default.",
+    author: { name: "Sam H", url: "https://www.linkedin.com/in/mghtut/" },
+    faq: [
+      {
+        question: "Does the Apple Search Ads ad group bid apply to every keyword?",
+        answer:
+          "It applies to keywords without their own bid, including keywords you add later. A keyword-level max CPT overrides the ad group default for that keyword.",
+      },
+      {
+        question: "If I raise the ad group default, do old keyword bids change?",
+        answer:
+          "No. Keywords that already have their own max CPT stay on that bid. Edit those rows, or use Edit Max CPT Bid for all keywords in the ad group.",
+      },
+      {
+        question: "Can I bulk edit Apple Search Ads keyword bids?",
+        answer:
+          "Yes. From the ad group keyword list, choose Edit Max CPT Bid for selected keywords or all keywords. You can set an amount or change bids by an amount or a percentage.",
+      },
+      {
+        question: "Do Maximize Conversions campaigns use a max CPT?",
+        answer:
+          "No. Maximize Conversions uses an auto-bidder and a target CPA. There is no keyword max CPT to edit.",
+      },
+    ],
+    about: [
+      { name: "Apple Search Ads" },
+      { name: "Max CPT" },
+      { name: "Ad Groups" },
+    ],
+    mentions: [
+      {
+        type: "SoftwareApplication",
+        name: "AppSkale",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "Web",
+        description:
+          "An Apple Search Ads analytics tool that shows keyword-level spend and RevenueCat subscription revenue on the same screen.",
+      },
+      {
+        type: "SoftwareApplication",
+        name: "RevenueCat",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "iOS, Android, Web",
+        description: "A subscription management platform for mobile apps.",
+      },
+    ],
+    keywords: [
+      "apple search ads keyword bid vs ad group bid",
+      "asa default max cpt",
+      "keyword bid overrides ad group",
+      "bulk edit apple ads bids",
+    ],
+    hasBody: true,
+  },
+  {
+    slug: "apple-search-ads-relevance",
+    title: "Relevance Decides Whether Your Apple Search Ad Can Run",
+    description:
+      "If the app is not a match for the search, Apple does not put it in the auction. A higher bid does not buy that query.",
+    author: { name: "Sam H", url: "https://www.linkedin.com/in/mghtut/" },
+    faq: [
+      {
+        question: "Can I bid my way into an irrelevant Apple Search Ads query?",
+        answer:
+          "No. Apple says an app that is not relevant to the search will not be shown, regardless of the bid. Relevance and the bid are both required.",
+      },
+      {
+        question: "Can I pay for the first ad position?",
+        answer:
+          "No. Apple says the ad may appear in any available position, and you cannot select or bid for a particular position.",
+      },
+      {
+        question: "What does Apple use to judge relevance?",
+        answer:
+          "The search query and the app metadata, including the title, description, and keywords, plus how well the product page matches the search.",
+      },
+      {
+        question: "Should I raise the bid if a keyword has zero impressions?",
+        answer:
+          "Only if the page actually answers that query and the bid is too low to enter auctions. If the app is not a match, fix the keyword or the page first.",
+      },
+    ],
+    about: [
+      { name: "Apple Search Ads" },
+      { name: "Relevance" },
+      { name: "Search Results" },
+    ],
+    mentions: [
+      {
+        type: "SoftwareApplication",
+        name: "AppSkale",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "Web",
+        description:
+          "An Apple Search Ads analytics tool that shows keyword-level spend and RevenueCat subscription revenue on the same screen.",
+      },
+      {
+        type: "SoftwareApplication",
+        name: "RevenueCat",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "iOS, Android, Web",
+        description: "A subscription management platform for mobile apps.",
+      },
+    ],
+    keywords: [
+      "apple search ads relevance",
+      "asa bid does not show ad",
+      "apple ads ad position",
+      "why apple search ads no impressions relevance",
+    ],
+    hasBody: true,
+  },
+  {
+    slug: "apple-search-ads-one-campaign-one-placement",
+    title: "One Apple Search Ads Campaign Is One Placement",
+    description:
+      "You pick one app and one placement when you create a campaign. Keywords exist only on search results.",
+    author: { name: "Sam H", url: "https://www.linkedin.com/in/mghtut/" },
+    faq: [
+      {
+        question: "Can one Apple Search Ads campaign run on the Today tab and in search results?",
+        answer:
+          "No. Each campaign is one placement: Today tab, Search tab, search results, or product pages. A second placement needs its own campaign and its own daily budget.",
+      },
+      {
+        question: "Which Apple Search Ads placement has keywords?",
+        answer:
+          "Search results. Today tab, Search tab, and product-page campaigns have bids and audience settings, not keywords.",
+      },
+      {
+        question: "Can I advertise two apps in one Apple Search Ads campaign?",
+        answer:
+          "You choose the app when you create the campaign. A second app needs its own campaign.",
+      },
+      {
+        question: "Can one search results campaign include several countries?",
+        answer:
+          "Yes. Apple lets you group countries in one campaign. Split them when revenue in those countries stops being one story.",
+      },
+    ],
+    about: [
+      { name: "Apple Search Ads" },
+      { name: "Campaign Structure" },
+      { name: "Ad Placements" },
+    ],
+    mentions: [
+      {
+        type: "SoftwareApplication",
+        name: "AppSkale",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "Web",
+        description:
+          "An Apple Search Ads analytics tool that shows keyword-level spend and RevenueCat subscription revenue on the same screen.",
+      },
+      {
+        type: "SoftwareApplication",
+        name: "RevenueCat",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "iOS, Android, Web",
+        description: "A subscription management platform for mobile apps.",
+      },
+    ],
+    keywords: [
+      "apple search ads one campaign one placement",
+      "asa campaign structure",
+      "apple ads keywords only search results",
+      "separate today tab campaign",
+    ],
+    hasBody: true,
+  },
+  {
+    slug: "apple-search-ads-today-tab-iphone-only",
+    title: "Today Tab Ads Run on iPhone",
+    description:
+      "Today tab ads do not run on iPad or on iOS 16.3 and earlier. The current format needs iOS 17.1 or later, plus an approved product page.",
+    author: { name: "Sam H", url: "https://www.linkedin.com/in/mghtut/" },
+    faq: [
+      {
+        question: "Do Apple Search Ads Today tab ads show on iPad?",
+        answer:
+          "No. Today tab ads run on iPhone. They are not available on iPad, or on iOS 16.3 and earlier.",
+      },
+      {
+        question: "Which iOS versions can see a Today tab ad?",
+        answer:
+          "The current format runs on iPhone with iOS 17.1 or later. iPhones on iOS 16.4 through 17.0 can see the older icon, name, and subtitle format.",
+      },
+      {
+        question: "Why is my Today tab ad on hold?",
+        answer:
+          "A custom product page with iPad-only assets is incompatible, because the placement only runs on iPhone. The ad can also be waiting on review of the icon, name, subtitle, and page assets.",
+      },
+      {
+        question: "Does a Today tab campaign have keywords?",
+        answer:
+          "No. It has a bid, an audience, and a custom product page as the tap destination. It cannot tell you which search query paid.",
+      },
+    ],
+    about: [
+      { name: "Apple Search Ads" },
+      { name: "Today Tab" },
+      { name: "iPhone" },
+    ],
+    mentions: [
+      {
+        type: "SoftwareApplication",
+        name: "AppSkale",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "Web",
+        description:
+          "An Apple Search Ads analytics tool that shows keyword-level spend and RevenueCat subscription revenue on the same screen.",
+      },
+      {
+        type: "SoftwareApplication",
+        name: "RevenueCat",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "iOS, Android, Web",
+        description: "A subscription management platform for mobile apps.",
+      },
+    ],
+    keywords: [
+      "apple search ads today tab iphone",
+      "today tab ads not on ipad",
+      "asa today tab ios version",
+      "today tab ad on hold ipad assets",
+    ],
+    hasBody: true,
+  },
+  {
     slug: "apple-search-ads-daily-budget-is-an-average",
     title: "Apple Search Ads Daily Budget Is a Monthly Average",
     description:
