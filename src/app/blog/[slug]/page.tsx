@@ -19,6 +19,11 @@ import { KeywordAudit30DayBody } from "@/components/blog/posts/apple-search-ads-
 import { RoasByCountryBody } from "@/components/blog/posts/apple-search-ads-roas-by-country";
 import { AppsFlyerAlternativeIndieDevsBody } from "@/components/blog/posts/appsflyer-alternative-indie-devs";
 import { SpendVsOrganicRankBody } from "@/components/blog/posts/does-apple-search-ads-spend-actually-affect-your-organic-app-store-ranking";
+import { AppleSearchAdsCampaignVsAdGroupNegativesBody } from "@/components/blog/posts/apple-search-ads-campaign-vs-ad-group-negatives";
+import { AppleSearchAdsLocationTargetingBody } from "@/components/blog/posts/apple-search-ads-location-targeting";
+import { AppleSearchAdsProductPageCategoriesBody } from "@/components/blog/posts/apple-search-ads-product-page-categories";
+import { AppleSearchAdsInvoiceBody } from "@/components/blog/posts/apple-search-ads-invoice";
+import { AppleSearchAdsAllEligibleUsersBody } from "@/components/blog/posts/apple-search-ads-all-eligible-users";
 import { AppleSearchAdsCpaTotalVsTapThroughBody } from "@/components/blog/posts/apple-search-ads-cpa-total-vs-tap-through";
 import { AppleSearchAdsKeywordBidVsAdGroupBidBody } from "@/components/blog/posts/apple-search-ads-keyword-bid-vs-ad-group-bid";
 import { AppleSearchAdsRelevanceBody } from "@/components/blog/posts/apple-search-ads-relevance";
@@ -88,6 +93,13 @@ import { LongTailKeywordsRankBody } from "@/components/blog/posts/long-tail-keyw
 type Params = { slug: string };
 
 const POST_BODIES: Record<string, ComponentType> = {
+  "apple-search-ads-campaign-vs-ad-group-negatives":
+    AppleSearchAdsCampaignVsAdGroupNegativesBody,
+  "apple-search-ads-location-targeting": AppleSearchAdsLocationTargetingBody,
+  "apple-search-ads-product-page-categories":
+    AppleSearchAdsProductPageCategoriesBody,
+  "apple-search-ads-invoice": AppleSearchAdsInvoiceBody,
+  "apple-search-ads-all-eligible-users": AppleSearchAdsAllEligibleUsersBody,
   "apple-search-ads-cpa-total-vs-tap-through":
     AppleSearchAdsCpaTotalVsTapThroughBody,
   "apple-search-ads-keyword-bid-vs-ad-group-bid":

@@ -55,6 +55,296 @@ export type BlogPost = {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "apple-search-ads-campaign-vs-ad-group-negatives",
+    title: "Put Apple Search Ads Negatives on the Right Level",
+    description:
+      "A campaign negative covers that campaign. An ad group negative covers one theme. Search results is the only placement that has them.",
+    author: { name: "Sam H", url: "https://www.linkedin.com/in/mghtut/" },
+    faq: [
+      {
+        question: "Do campaign negative keywords apply to every ad group?",
+        answer:
+          "A negative you save on the campaign covers that campaign. A negative you save on an ad group stays on that ad group. Use the campaign only for queries every theme in it should refuse.",
+      },
+      {
+        question: "Can I add negative keywords to a Today tab campaign?",
+        answer:
+          "No. Negative keywords exist on search results campaigns. Today tab, Search tab, and product-page campaigns have bids and audience settings, not keywords.",
+      },
+      {
+        question: "How many negative keywords can an Apple Search Ads ad group have?",
+        answer:
+          "Up to 5,000 per ad group and 5,000 per campaign. A bulk upload is limited to 5,000 rows. Adding existing keywords as negatives is limited to 50 at a time.",
+      },
+      {
+        question: "What match type do new negative keywords use?",
+        answer:
+          "Exact. An Exact negative blocks that phrase. It does not block a close variant or a different word order.",
+      },
+    ],
+    about: [
+      { name: "Apple Search Ads" },
+      { name: "Negative Keywords" },
+      { name: "Ad Groups" },
+    ],
+    mentions: [
+      {
+        type: "SoftwareApplication",
+        name: "AppSkale",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "Web",
+        description:
+          "An Apple Search Ads analytics tool that shows keyword-level spend and RevenueCat subscription revenue on the same screen.",
+      },
+      {
+        type: "SoftwareApplication",
+        name: "RevenueCat",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "iOS, Android, Web",
+        description: "A subscription management platform for mobile apps.",
+      },
+    ],
+    keywords: [
+      "apple search ads campaign negative keywords",
+      "asa ad group vs campaign negatives",
+      "negative keyword limit apple ads",
+      "where to add apple ads negatives",
+    ],
+    hasBody: true,
+  },
+  {
+    slug: "apple-search-ads-location-targeting",
+    title: "Location Targeting in Apple Search Ads",
+    description:
+      "Location narrowing works in some countries only, and not on a campaign that already runs in more than one country.",
+    author: { name: "Sam H", url: "https://www.linkedin.com/in/mghtut/" },
+    faq: [
+      {
+        question: "Can I target a city in Apple Search Ads?",
+        answer:
+          "In some countries, including the United States and the United Kingdom, an ad group can narrow location inside the campaign’s storefront. The default is everyone in the campaign’s countries.",
+      },
+      {
+        question: "Why can’t I set a location on my Apple Search Ads campaign?",
+        answer:
+          "Location refinement is unavailable when the campaign runs in more than one country. It is also limited to Apple’s list of supported storefronts.",
+      },
+      {
+        question: "Should a subscription app target one city?",
+        answer:
+          "Only if the product cannot serve the rest of the country. A city filter cuts impressions. It does not give you separate revenue by city.",
+      },
+      {
+        question: "Does location targeting change my bids?",
+        answer:
+          "No. It limits who can see the ad. Bids, keywords, and the daily budget stay what you set.",
+      },
+    ],
+    about: [
+      { name: "Apple Search Ads" },
+      { name: "Location Targeting" },
+      { name: "Audience Settings" },
+    ],
+    mentions: [
+      {
+        type: "SoftwareApplication",
+        name: "AppSkale",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "Web",
+        description:
+          "An Apple Search Ads analytics tool that shows keyword-level spend and RevenueCat subscription revenue on the same screen.",
+      },
+      {
+        type: "SoftwareApplication",
+        name: "RevenueCat",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "iOS, Android, Web",
+        description: "A subscription management platform for mobile apps.",
+      },
+    ],
+    keywords: [
+      "apple search ads location targeting",
+      "asa city targeting",
+      "apple ads location refinement multiple countries",
+      "target a city apple search ads",
+    ],
+    hasBody: true,
+  },
+  {
+    slug: "apple-search-ads-product-page-categories",
+    title: "Product-Page Ads Let You Pick a Category",
+    description:
+      "These ads appear in You Might Also Like. You can run them in every category, categories like yours, or categories different from yours.",
+    author: { name: "Sam H", url: "https://www.linkedin.com/in/mghtut/" },
+    faq: [
+      {
+        question: "Where do Apple Search Ads product-page ads appear?",
+        answer:
+          "At the top of You Might Also Like, after someone scrolls to the bottom of another app’s product page. They are not available in mainland China.",
+      },
+      {
+        question: "Can I choose which apps show my product-page ad?",
+        answer:
+          "You choose a category scope: all categories, categories like yours, or categories different from yours. There is no keyword and no list of specific apps.",
+      },
+      {
+        question: "Do product-page ads have negative keywords?",
+        answer:
+          "No. The campaign has a bid and audience settings. Search results is the placement with keywords and negatives.",
+      },
+      {
+        question: "How do product-page ads appear on an Apple Ads invoice?",
+        answer:
+          "As CPT-WB, cost per tap for product pages while browsing, on that campaign’s name and region.",
+      },
+    ],
+    about: [
+      { name: "Apple Search Ads" },
+      { name: "Product Pages" },
+      { name: "App Categories" },
+    ],
+    mentions: [
+      {
+        type: "SoftwareApplication",
+        name: "AppSkale",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "Web",
+        description:
+          "An Apple Search Ads analytics tool that shows keyword-level spend and RevenueCat subscription revenue on the same screen.",
+      },
+      {
+        type: "SoftwareApplication",
+        name: "RevenueCat",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "iOS, Android, Web",
+        description: "A subscription management platform for mobile apps.",
+      },
+    ],
+    keywords: [
+      "apple search ads product page ads",
+      "you might also like apple ads",
+      "asa product page categories",
+      "cpt-wb apple ads",
+    ],
+    hasBody: true,
+  },
+  {
+    slug: "apple-search-ads-invoice",
+    title: "How to Read an Apple Ads Invoice",
+    description:
+      "Each line is a campaign, a region, and an ad model. The model tells you whether Apple billed taps or installs, and which placement.",
+    author: { name: "Sam H", url: "https://www.linkedin.com/in/mghtut/" },
+    faq: [
+      {
+        question: "What do the Apple Ads invoice codes mean?",
+        answer:
+          "CPI-KW is Basic search results, billed per install. CPT-KW is Advanced search results, CPT-ST is the Search tab, CPT-TT is the Today tab, and CPT-WB is product pages while browsing. Those CPT lines bill per tap.",
+      },
+      {
+        question: "Why does my Apple Ads invoice show a campaign name?",
+        answer:
+          "Advanced charges are tied to a campaign ID and campaign name. Basic charges use an app promotion ID, plus the app name and app ID.",
+      },
+      {
+        question: "What is the difference between units and spend on an Apple Ads invoice?",
+        answer:
+          "Units are the customer interactions for that ad model, such as taps or installs. Spend amount and invoiced amount are both listed by campaign and region.",
+      },
+      {
+        question: "Can one invoice line mix Search tab and search results?",
+        answer:
+          "Each line has one ad model. A separate placement should be its own campaign, so its taps show under that campaign name.",
+      },
+    ],
+    about: [
+      { name: "Apple Search Ads" },
+      { name: "Billing" },
+      { name: "Invoices" },
+    ],
+    mentions: [
+      {
+        type: "SoftwareApplication",
+        name: "AppSkale",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "Web",
+        description:
+          "An Apple Search Ads analytics tool that shows keyword-level spend and RevenueCat subscription revenue on the same screen.",
+      },
+      {
+        type: "SoftwareApplication",
+        name: "RevenueCat",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "iOS, Android, Web",
+        description: "A subscription management platform for mobile apps.",
+      },
+    ],
+    keywords: [
+      "apple ads invoice",
+      "cpt-kw cpt-st cpt-tt cpt-wb",
+      "apple search ads billing",
+      "how to read apple ads invoice",
+    ],
+    hasBody: true,
+  },
+  {
+    slug: "apple-search-ads-all-eligible-users",
+    title: "Keep One Apple Search Ads Campaign on All Eligible Users",
+    description:
+      "Device, customer type, age, gender, and location each cut impressions. If you narrow one campaign, keep another open to everyone.",
+    author: { name: "Sam H", url: "https://www.linkedin.com/in/mghtut/" },
+    faq: [
+      {
+        question: "What does all eligible users mean in Apple Search Ads?",
+        answer:
+          "It is the default audience. The ad group can reach people in the campaign’s countries without an extra device, demographic, customer-type, or location limit.",
+      },
+      {
+        question: "Do audience settings reduce impressions?",
+        answer:
+          "Yes. Apple says modifying audience settings narrows who can see the ad and reduces impressions. Age and gender also only reach people with Personalized Ads on.",
+      },
+      {
+        question: "Should I turn off the broad campaign after I add a narrow one?",
+        answer:
+          "No. Apple recommends keeping a campaign that still reaches all eligible users when you modify audience settings somewhere else.",
+      },
+      {
+        question: "Why did my Apple Search Ads campaign stop spending after an audience edit?",
+        answer:
+          "The audience may now be too small to enter auctions. Undo the audience change before you raise the bid.",
+      },
+    ],
+    about: [
+      { name: "Apple Search Ads" },
+      { name: "Audience Settings" },
+      { name: "All Eligible Users" },
+    ],
+    mentions: [
+      {
+        type: "SoftwareApplication",
+        name: "AppSkale",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "Web",
+        description:
+          "An Apple Search Ads analytics tool that shows keyword-level spend and RevenueCat subscription revenue on the same screen.",
+      },
+      {
+        type: "SoftwareApplication",
+        name: "RevenueCat",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "iOS, Android, Web",
+        description: "A subscription management platform for mobile apps.",
+      },
+    ],
+    keywords: [
+      "apple search ads all eligible users",
+      "asa audience settings impressions",
+      "apple ads narrow audience no spend",
+      "keep a broad apple search ads campaign",
+    ],
+    hasBody: true,
+  },
+  {
     slug: "apple-search-ads-cpa-total-vs-tap-through",
     title: "Sort Apple Search Ads by Tap-Through CPA",
     description:
